@@ -1,0 +1,11 @@
+{
+  "profile_name": "생활과 윤리",
+  "exam_family": "평가원",
+  "grade": "고3",
+  "source_mode": "all",
+  "download_root": "downloads",
+  "reports_dir": "reports",
+  "academic_year_start": 2025,
+  "academic_year_end": 2027,
+  "extract_zip_on_download": true
+}

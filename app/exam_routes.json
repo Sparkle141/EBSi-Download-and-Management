@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "year_range": {
+    "min_year": 2014,
+    "max_year": 2028,
+    "default_start": 2020,
+    "default_end": 2028
+  },
+  "ebsi": {
+    "previous_paper_page": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs",
+    "previous_paper_ajax": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperListAjax.ajax",
+    "download_base": "https://wdown.ebsi.co.kr/W61001/01exam",
+    "fullservice_main_url": "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs",
+    "fullservice_top_ajax": "https://www.ebsi.co.kr/ebs/xip/xipt/RetrieveSCVMainTop.ajax",
+    "auto_discover_active_fullservice": true
+  },
+  "special_execution_months": {
+    "2021|수능": "12",
+    "2023|9월": "08"
+  },
+  "ebsi_fullservice_exams": [
+    {
+      "irecord": "202611193",
+      "academic_year": "2027",
+      "execution_year": "2026",
+      "session": "수능",
+      "exam_family": "kice",
+      "target_cd": "D300",
+      "title": "2027학년도 대학수학능력시험 (EBSi 풀서비스)",
+      "enabled": true,
+      "note": "갓 시행된 시험이 기출문제 탭으로 이동하기 전 임시 거류하는 풀서비스 경로. 새 시험 시행 시 irecord만 추가/갱신하세요."
+    }
+  ],
+  "kice_homepage": {
+    "enabled": true,
+    "base_url": "https://www.suneung.re.kr",
+    "list_path": "/boardCnts/list.do",
+    "view_path": "/boardCnts/view.do",
+    "file_down_path": "/boardCnts/fileDown.do",
+    "boards": {
+      "수능": {
+        "board_id": "1500234",
+        "m": "0403",
+        "s": "suneung"
+      },
+      "모의평가": {
+        "board_id": "1500236",
+        "m": "0404",
+        "s": "suneung"
+      }
+    },
+    "area_codes": {
+      "국어": "국어",
+      "수학": "수학",
+      "영어": "영어",
+      "한국사": "한국사",
+      "사회탐구": "사회탐구",
+      "과학탐구": "과학탐구",
+      "직업탐구": "직업탐구",
+      "제2외국어/한문": "2제2외국어/한문15"
+    }
+  }
+}
